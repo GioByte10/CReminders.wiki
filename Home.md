@@ -1,1 +1,3 @@
-Welcome to the CReminders wiki!
+[Español](https://github.com/GioByte10/CReminders/wiki/Home/Español)
+
+## Español
